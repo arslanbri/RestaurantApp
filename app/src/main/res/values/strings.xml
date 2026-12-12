@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Restaurant menu App</string>
+
+    <string name="Rindfleisch"> Rindfleisch-Gemüse-Stir-Fry </string>
+
+    <string name="RindfleischDescription">
+        Ein köstliches Gericht aus zarten Rindfleischstreifen,
+        perfekt gebraten mit frischen Paprikaschoten und Frühlingszwiebeln,
+        serviert auf einem Bett aus fluffigem, weißem Reis.
+    </string>
+
+
+    <string name="SteakSpargel">Hühnchen-Filet Royal mit Spargel </string>
+
+    <string name="SteakSpargelDescription">
+        Ein zartes, saftig gegrilltes Filetsteak,
+        begleitet von knackigen grünen Spargelspitzen
+        und sonnengereiften Kirschtomaten für ein exquisit luxuriöses Geschmackserlebnis.
+    </string>
+
+
+    <string name="SteakGemüse">Rind-Filet Royal mit gegrilltem Gemüse</string>
+
+    <string name="SteakGemüseDescription">
+        Ein zartes, perfekt gegrilltes Filetsteak,begleitet von karamellisierten Möhren,
+        goldgelben Kartoffelecken und aromatischen Kräutern,
+        veredelt mit einer dezenten Balsamico-Glasur für ein wahrhaft königliches Festmahl.
+    </string>
+
+
+    <string name="Pasta"> Penne Pasta alla Bella </string>
+
+    <string name="PastaDescription">
+        Al dente gekochte Penne in einer reichhaltigen, hausgemachten Tomatensauce,
+        verfeinert mit frischem Basilikum und gehobeltem Parmesan,
+        für ein authentisches und herzhaftes italienisches Genusserlebnis
+    </string>
+
+
+    <string name="Obstteller">  Früchte-Mélange de Luxe</string>
+
+    <string name="ObsttellerDescription">
+        Eine erfrischende Komposition aus saftigen Orangen,
+        knackigen Äpfeln, süßen Trauben, aromatischen Kiwis, reifen Erdbeeren und verlockenden Himbeeren,
+        kunstvoll arrangiert für ein farbenfrohes und gesundes Geschmackserlebnis.
+    </string>
+
+
+    <string name="Salat"> Sommerlicher Garten-Salat</string>
+
+    <string name="SalatDescription">
+        Ein bunter, frischer Salat aus knackigen Paprikastücken, saftigen Tomaten,
+        grünen Gurken und aromatischem Basilikum,
+        leicht mariniert in einem Zitronen-Olivenöl-Dressing
+        für einen belebenden und gesunden Genussmoment.
+    </string>
+
+
+    <string name="error_no_data">Keine Daten verfügbar</string>
+
+</resources>
